@@ -3,7 +3,7 @@ const app = express()
 const port = 3000
 
 app.get('/about', (req, res) => {
-    res.send('Hello World!')
+    res.send('ritik')
 })
 
 const PORT = 4000; // change to desired port
